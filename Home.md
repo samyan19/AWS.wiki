@@ -1,4 +1,4 @@
-### Notes
+### AWS Basics
 
 * Every offering in Amazon's cloud is a service.
 * AWS stands for Amazon Web Service.
